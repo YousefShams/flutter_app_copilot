@@ -11,6 +11,12 @@ OpenAI, or Claude**, runs model-requested actions through your handler, and
 returns the model's final reply. Your app keeps control of its business rules,
 data, and UI.
 
+> **Going to production?** This package sends your API key from inside the
+> app, so it's best for prototypes and demos. For real users, add
+> [flutter_app_copilot_firebase](https://pub.dev/packages/flutter_app_copilot_firebase)
+> to run Gemini through Firebase AI Logic without shipping a key.
+> [Details below](#production-keep-the-key-off-the-device).
+
 ## Demo
 
 <table>
@@ -41,6 +47,7 @@ A companion Flutter app that uses the package is available at
 | Typed failures | Distinguish invalid input, request errors, and unusable replies. |
 | Optional navigation context | Describe the current GoRouter stack and available routes. |
 | Ready-made navigation action | Let the model reset the stack, push, replace, and pop on your GoRouter. |
+| Production path | Run Gemini through Firebase AI Logic with [flutter_app_copilot_firebase](https://pub.dev/packages/flutter_app_copilot_firebase), so no key ships in the app. |
 
 ## How it works
 
@@ -147,6 +154,29 @@ function definition or dispatch its calls; implement both explicitly.
 packaged default, available through `AIProvider.defaultModelName`.
 To switch providers, change the factory value and supply the matching credentials
 and model ID.
+
+### Production: keep the key off the device
+
+These services send your API key from inside the app, which suits prototypes
+and demos, but anyone can pull a key out of an app build. For production, add
+[flutter_app_copilot_firebase](https://pub.dev/packages/flutter_app_copilot_firebase).
+It runs Gemini through Firebase AI Logic, so the key stays on Firebase's
+servers and App Check blocks requests that don't come from your app.
+
+```bash
+flutter pub add flutter_app_copilot_firebase
+```
+
+After [setting up Firebase AI Logic and App Check](https://pub.dev/packages/flutter_app_copilot_firebase#setup),
+replace the `AIServiceFactory.create(...)` call. There is no API key to pass,
+and your actions, handler, and navigation stay the same:
+
+```dart
+final ai = FirebaseAIService(
+  configuration: configuration,
+  actionHandler: actionHandler,
+);
+```
 
 ## Navigation context
 
