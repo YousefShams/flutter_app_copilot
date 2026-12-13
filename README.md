@@ -16,7 +16,7 @@ data, and UI.
 <table>
   <tr>
     <td align="center" width="320">
-      <img src="https://raw.githubusercontent.com/yousef-shams-akqa/flutter_ai_operator/main/doc/demo.gif" alt="Demo of the AI agent turning on dark mode and changing the user's name from chat messages" width="280" />
+      <img src="https://raw.githubusercontent.com/YousefShams/flutter_ai_operator/main/doc/demo.gif" alt="Demo of the AI agent turning on dark mode and changing the user's name from chat messages" width="280" />
     </td>
     <td valign="middle">
       <p>In this demo, a user chats with the in-app agent and the app responds:</p>
@@ -28,6 +28,9 @@ data, and UI.
     </td>
   </tr>
 </table>
+
+A companion Flutter app that uses the package is available at
+[YousefShams/ai_operator_app](https://github.com/YousefShams/ai_operator_app).
 
 ## Features
 
@@ -264,7 +267,7 @@ app boundary.
 
 | The package owns | Your app owns |
 | --- | --- |
-| Provider requests and response parsing | Provider selection, credentials, and Firebase setup |
+| Provider requests and response parsing | Provider selection and credentials |
 | Tool-call continuation and provider failures | Function definitions, argument validation, and actions |
 | Chat models and route-context formatting | Conversation state, storage, and UI |
 | Optional GoRouter navigation action and its tools | Your routes and which ones the model may open |

@@ -66,8 +66,6 @@ model uses the package's default.
 
 ## Testing
 
-`flutter test` runs the offline package tests, including the example handler's
-success, action selection, missing-action, invalid-argument, and unknown-function
-cases, plus JSON parsing and the action's empty, single-value, and longer-list
-cases. These tests live in
-[`test/example_action_handler_test.dart`](../test/example_action_handler_test.dart).
+`flutter test` runs the offline package tests in [`test/`](../test), covering provider
+flows, HTTP behavior, schema mapping, router context, and the navigation action.
+The example itself has no dedicated tests.
