@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1
+- README: for production, point to
+  [flutter_app_copilot_firebase](https://pub.dev/packages/flutter_app_copilot_firebase),
+  which runs Gemini through Firebase AI Logic so no API key ships in the app.
+- Update the repository and example app links after the rename.
+
 ## 0.3.0
 - Add `AIConfiguration.contextSources`: each `AppContextSource` is read on every
   `send()` and appended to the final user message. `GoRouterContextSource`
