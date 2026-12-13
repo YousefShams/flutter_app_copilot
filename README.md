@@ -16,7 +16,7 @@ data, and UI.
 <table>
   <tr>
     <td align="center" width="320">
-      <img src="https://raw.githubusercontent.com/YousefShams/flutter_ai_operator/main/doc/demo.gif" alt="Demo of the AI agent turning on dark mode and changing the user's name from chat messages" width="280" />
+      <img src="https://raw.githubusercontent.com/YousefShams/flutter_app_copilot/main/doc/demo.gif" alt="Demo of the AI agent turning on dark mode and changing the user's name from chat messages" width="280" />
     </td>
     <td valign="middle">
       <p>In this demo, a user chats with the in-app agent and the app responds:</p>
