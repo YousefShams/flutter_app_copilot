@@ -30,7 +30,7 @@ data, and UI.
 </table>
 
 A companion Flutter app that uses the package is available at
-[YousefShams/ai_operator_app](https://github.com/YousefShams/ai_operator_app).
+[YousefShams/copilot_shop](https://github.com/YousefShams/copilot_shop).
 
 ## Features
 
